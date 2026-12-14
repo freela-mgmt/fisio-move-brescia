@@ -1,0 +1,3 @@
+# Direct motion and access review
+
+Actualsourceandnewmenu/contact/openstate screenshots+recordings. Fullviewportmobilemenu250msease, hamburger300msease-in-out; Escape/restoredfocus/inertbackground verified. Desktop220pxcontactpanel250msrightmargin, sourceequivalent. StaticCSSoverlap14.25/11.5percent, nofalseparallax. Manualfactualinformationcardsnextscroll desktop456px/mobile254px, smoothnativepointer, instantkeyboard/reduced; touchsnap. Fixedbottomcontact/scrolltopretained. Reducedtransition-propertynone. No3D/extraentrances/autoplay. Nativevideosactuallyplayandunload; exactsourceandreasonsinmediareview. Browsererrors0,visiblebrokenimages0, finaloverflowwidth=scrollWidthbothviews. Optionaltests/lint/coverage/Storybookoff, fullweb/docsbuildsuccess.

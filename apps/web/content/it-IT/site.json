@@ -128,24 +128,24 @@
   "video": {
     "title": "Dal centro,\nal movimento.",
     "paragraphs": [
-      "Una selezione dal profilo Instagram ufficiale: il centro racconta il lavoro nella riabilitazione sportiva.",
-      "I video restano sulla piattaforma originale. Scegli di caricare il lettore per guardarli con i suoi controlli."
+      "Un video dal profilo ufficiale Fisio Move e la presentazione del centro pubblicata da SDENG, che riporta anche l’indirizzo di Via Sardegna 5.",
+      "I video restano sulle rispettive piattaforme originali. Scegli di caricare il lettore per guardarli con i suoi controlli."
     ],
     "sourceAction": "APRI IL PROFILO UFFICIALE",
     "load": "CARICA IL VIDEO INSTAGRAM",
     "close": "CHIUDI IL LETTORE",
-    "frameTitle": "Fisio Move Brescia — video ufficiale di riabilitazione sportiva",
-    "notice": "Video originale Instagram. Si chiude quando esci dalla sezione o nascondi la pagina. Le esperienze mostrate non garantiscono risultati individuali.",
+    "frameTitle": "Fisio Move Brescia — contenuto pubblico originale",
+    "notice": "Contenuti originali di Fisio Move e del partner SDENG. Il lettore si chiude quando esci dalla sezione o nascondi la pagina. Le esperienze mostrate non garantiscono risultati individuali.",
     "posts": [
       {
-        "id": "DcyCGnxtaKj",
-        "label": "Movimento e progressione",
-        "url": "https://www.instagram.com/fisiomovebrescia/reel/DcyCGnxtaKj/"
+        "id": "DeeOYgJNR1x",
+        "label": "Dal profilo Fisio Move",
+        "url": "https://www.instagram.com/fisiomovebrescia/reel/DeeOYgJNR1x/"
       },
       {
-        "id": "DNVUBB3sIfq",
-        "label": "Riabilitazione sportiva",
-        "url": "https://www.instagram.com/fisiomovebrescia/reel/DNVUBB3sIfq/"
+        "id": "Da-UQrixY85",
+        "label": "Fisio Move e SDENG",
+        "url": "https://www.instagram.com/sdengers/reel/Da-UQrixY85/"
       }
     ]
   },
