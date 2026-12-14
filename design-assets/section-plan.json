@@ -1,0 +1,17 @@
+{
+  "mode": "segment-catalog",
+  "reference": "marple-physiotherapy",
+  "mapping": {
+    "hero": "Sports rehabilitation centre in Brescia, direct WhatsApp",
+    "introduction": "Verified multidisciplinary model, no guarantees/awards",
+    "featured-service-and-links": "Verified sport/physio/nutrition/psychology/movement/contact topics, no unsupportedPilates/pediatric/prenatal offers",
+    "care": "Published biopsychosocial approach",
+    "rehabilitation": "Official sports movement content, no exercise prescription",
+    "location": "Single ViaSardegna5 location, no hours invented",
+    "practical-note": "Ask direct contact for availability/prices",
+    "booking-band": "Contact information left plus own original native video right; no simulated booking form",
+    "information-slider": "Manual cards with verified service/contact facts instead invented testimonials",
+    "map": "Direct map link/location panel, no capturedGooglemap tiles",
+    "footer": "Centre contact/officialInstagram/disclosure, no newsletter/unknown hours"
+  }
+}

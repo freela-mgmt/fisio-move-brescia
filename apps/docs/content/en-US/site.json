@@ -1,0 +1,26 @@
+{
+  "title": "Fisio Move Brescia — independent preview",
+  "description": "T0 static Italian sports rehabilitation centre proposal, engineered from Marple Physiotherapy.",
+  "sections": [
+    {
+      "title": "Factual content",
+      "text": "Official Instagram confirms multidisciplinary sports rehabilitation, physiotherapy/nutrition/psychology support, Via Sardegna5Brescia, validated WhatsApp and public email. No unverified prices, hours, professional credentials or testimonials."
+    },
+    {
+      "title": "Architecture and configuration",
+      "text": "Next static export web/docs, typed JSON CMS through Zod adapter, domain port, factory and ConfigManager provider registries. No forms/backend or real appointment registration."
+    },
+    {
+      "title": "Reference and design",
+      "text": "Marple homepage blueprint4090nodes, two-viewport screenshots/recordings and CSS/JS.100vhhero, static alternating overlap, service anchors, contact/video band, factual manual slider, map-link panel. UIUX Bebas Neue/Source Sans3 and exact red/pink palette."
+    },
+    {
+      "title": "Media and motion",
+      "text": "Different licensed illustrative Pexels photos. Official Instagram original-video native player, opt-in/offscreen unload.250msfullviewportmenu,300msburger,220pxdesktopcontactpanel250ms. Source static overlap is not parallax."
+    },
+    {
+      "title": "Checks and preview",
+      "text": "Build/export, direct browser media/responsive/function/motion/fidelity review and Lighthouse required. Tests/lint/Storybook/coverage off. Preview on freela-mgmt GitHub Pages, noindex."
+    }
+  ]
+}

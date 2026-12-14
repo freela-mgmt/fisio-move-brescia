@@ -1,0 +1,54 @@
+{
+  "source_css_url": "https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@300;400;500;600;700&family=Bebas+Neue&display=swap",
+  "font_faces": [
+    {
+      "family": "Bebas Neue",
+      "style": "normal",
+      "weight": "400",
+      "url": "https://fonts.gstatic.com/s/bebasneue/v16/JTUSjIg69CK48gW7PXooxW4.ttf",
+      "file": "bebas-neue-400-normal.ttf",
+      "unicode_range": null
+    },
+    {
+      "family": "Source Sans 3",
+      "style": "normal",
+      "weight": "300",
+      "url": "https://fonts.gstatic.com/s/sourcesans3/v20/nwpBtKy2OAdR1K-IwhWudF-R9QMylBJAV3Bo8Kzm61EN.ttf",
+      "file": "source-sans-3-300-normal.ttf",
+      "unicode_range": null
+    },
+    {
+      "family": "Source Sans 3",
+      "style": "normal",
+      "weight": "400",
+      "url": "https://fonts.gstatic.com/s/sourcesans3/v20/nwpBtKy2OAdR1K-IwhWudF-R9QMylBJAV3Bo8Ky461EN.ttf",
+      "file": "source-sans-3-400-normal.ttf",
+      "unicode_range": null
+    },
+    {
+      "family": "Source Sans 3",
+      "style": "normal",
+      "weight": "500",
+      "url": "https://fonts.gstatic.com/s/sourcesans3/v20/nwpBtKy2OAdR1K-IwhWudF-R9QMylBJAV3Bo8KyK61EN.ttf",
+      "file": "source-sans-3-500-normal.ttf",
+      "unicode_range": null
+    },
+    {
+      "family": "Source Sans 3",
+      "style": "normal",
+      "weight": "600",
+      "url": "https://fonts.gstatic.com/s/sourcesans3/v20/nwpBtKy2OAdR1K-IwhWudF-R9QMylBJAV3Bo8Kxm7FEN.ttf",
+      "file": "source-sans-3-600-normal.ttf",
+      "unicode_range": null
+    },
+    {
+      "family": "Source Sans 3",
+      "style": "normal",
+      "weight": "700",
+      "url": "https://fonts.gstatic.com/s/sourcesans3/v20/nwpBtKy2OAdR1K-IwhWudF-R9QMylBJAV3Bo8Kxf7FEN.ttf",
+      "file": "source-sans-3-700-normal.ttf",
+      "unicode_range": null
+    }
+  ],
+  "license": "SIL Open Font License; exact license files saved per family"
+}

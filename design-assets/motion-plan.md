@@ -1,0 +1,3 @@
+# Reference-led motion and Emil plan
+
+T0 purpose: direct navigation/contact and original clinical activity video. No3D or parallax; measured source overlap is static translate percentages. Mobilefullviewportmenu250mseaseopacity/visibility, burger300msease-in-out. Desktop220pxcontactpanel250msease. FixedbottomCTA. Manual information slider uses native smoothscroll like sourcepublicreviewplugin, keyboard/reducedinstant. Source actualautoplayenabledstatusunknown, no autoplay inferred. No decorative entrances. Videos native opt-in, offscreen/hidden unload and source fallback. Keyboard/reducedmenu/contactinstant;focus/Escape/inert and actual browser review required.

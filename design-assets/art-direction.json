@@ -1,0 +1,238 @@
+{
+  "schema_version": 1,
+  "id": "marple-physiotherapy",
+  "name": "Marple Physiotherapy public homepage",
+  "status": "ready",
+  "created_on": "2026-12-14",
+  "references": [
+    {
+      "type": "website",
+      "url": "https://marplephysio.com/",
+      "evidence_path": "catalog/art-directions/references/marple-physiotherapy/engineering/evidence/desktop-scroll-0.png",
+      "sha256": "cce34f87343316669a7c114ec145ab8e2674ba0c8a9a09a0a21098cf6c009c15",
+      "method": "Two viewport DOM, complete scroll screenshots/recordings, downloaded CSS/JS, actual menu/contact/slider interaction"
+    }
+  ],
+  "engineering": "catalog/art-directions/references/marple-physiotherapy/engineering/blueprint.json",
+  "observed_visuals": "Fullbleed oneviewport hero, centered messaging, fixedcontact/bottomCTA; two-columnintro; overlapping alternating white bordered textcards/photo; sixlinkgrid; booking/video and information bands; map/contactfooter.",
+  "art_direction_prompt": "Preserve measured source container hierarchy, static overlaps, responsive reversal, global rhythm and actual menu/contact behavior. Different licensed photos, verified sports rehabilitation centre content; mandatory UIUX colors/fonts.",
+  "section_rules": {
+    "hero": {
+      "nodes": {
+        "desktop": "desktop-node-7",
+        "mobile": "mobile-node-7"
+      },
+      "geometry": {
+        "desktop": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 1000
+        },
+        "mobile": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 844
+        }
+      }
+    },
+    "introduction": {
+      "nodes": {
+        "desktop": "desktop-node-116",
+        "mobile": "mobile-node-116"
+      },
+      "geometry": {
+        "desktop": {
+          "x": 0,
+          "y": 1128,
+          "width": 1440,
+          "height": 311.703125
+        },
+        "mobile": {
+          "x": 0,
+          "y": 908,
+          "width": 390,
+          "height": 591.703125
+        }
+      }
+    },
+    "featured-service-and-links": {
+      "nodes": {
+        "desktop": "desktop-node-124",
+        "mobile": "mobile-node-124"
+      },
+      "geometry": {
+        "desktop": {
+          "x": 0,
+          "y": 1439.703125,
+          "width": 1440,
+          "height": 1039.640625
+        },
+        "mobile": {
+          "x": 0,
+          "y": 1499.703125,
+          "width": 390,
+          "height": 1517.234375
+        }
+      }
+    },
+    "care": {
+      "nodes": {
+        "desktop": "desktop-node-154",
+        "mobile": "mobile-node-154"
+      },
+      "geometry": {
+        "desktop": {
+          "x": 0,
+          "y": 2479.34375,
+          "width": 1440,
+          "height": 625.90625
+        },
+        "mobile": {
+          "x": 0,
+          "y": 3016.9375,
+          "width": 390,
+          "height": 889.5
+        }
+      }
+    },
+    "rehabilitation": {
+      "nodes": {
+        "desktop": "desktop-node-162",
+        "mobile": "mobile-node-162"
+      },
+      "geometry": {
+        "desktop": {
+          "x": 0,
+          "y": 3105.25,
+          "width": 1440,
+          "height": 553.515625
+        },
+        "mobile": {
+          "x": 0,
+          "y": 3906.4375,
+          "width": 390,
+          "height": 831.5
+        }
+      }
+    },
+    "location": {
+      "nodes": {
+        "desktop": "desktop-node-171",
+        "mobile": "mobile-node-171"
+      },
+      "geometry": {
+        "desktop": {
+          "x": 0,
+          "y": 3658.765625,
+          "width": 1440,
+          "height": 585.90625
+        },
+        "mobile": {
+          "x": 0,
+          "y": 4737.9375,
+          "width": 390,
+          "height": 825.5
+        }
+      }
+    },
+    "practical-note": {
+      "nodes": {
+        "desktop": "desktop-node-181",
+        "mobile": "mobile-node-181"
+      },
+      "geometry": {
+        "desktop": {
+          "x": 0,
+          "y": 4244.671875,
+          "width": 1440,
+          "height": 192
+        },
+        "mobile": {
+          "x": 0,
+          "y": 5563.4375,
+          "width": 390,
+          "height": 320
+        }
+      }
+    },
+    "booking-band": {
+      "nodes": {
+        "desktop": "desktop-node-184",
+        "mobile": "mobile-node-184"
+      },
+      "geometry": {
+        "desktop": {
+          "x": 0,
+          "y": 4436.671875,
+          "width": 1440,
+          "height": 1209.296875
+        },
+        "mobile": {
+          "x": 0,
+          "y": 5883.4375,
+          "width": 390,
+          "height": 2208.765625
+        }
+      }
+    },
+    "information-slider": {
+      "nodes": {
+        "desktop": "desktop-node-234",
+        "mobile": "mobile-node-234"
+      },
+      "geometry": {
+        "desktop": {
+          "x": 0,
+          "y": 5709.96875,
+          "width": 1440,
+          "height": 443.390625
+        },
+        "mobile": {
+          "x": 0,
+          "y": 8124.203125,
+          "width": 390,
+          "height": 813.5625
+        }
+      }
+    },
+    "map": {
+      "nodes": {
+        "desktop": [
+          "node-414"
+        ],
+        "mobile": []
+      },
+      "note": "Fullwidth Google map source. New direct map-link panel avoids external tracking/API keys; same fullwidth location role, documented technical/privacy exception."
+    },
+    "footer": {
+      "nodes": {
+        "desktop": "desktop-node-785",
+        "mobile": "mobile-node-675"
+      },
+      "geometry": {
+        "desktop": {
+          "x": 0,
+          "y": 7027.359375,
+          "width": 1440,
+          "height": 612.703125
+        },
+        "mobile": {
+          "x": 0,
+          "y": 9189.140625,
+          "width": 390,
+          "height": 1557.3125
+        }
+      }
+    }
+  },
+  "authority": {
+    "layout_motion": "reference_owned",
+    "palette_type": "uiux_owned"
+  },
+  "referenceCatalogId": "ref-944ff30f5b7b",
+  "artReferenceSource": "catalog",
+  "referenceUrl": "https://marplephysio.com/",
+  "selectionReason": "Direct sports/rehabilitation service presentation; zero prior use; adaptable single-centre content."
+}

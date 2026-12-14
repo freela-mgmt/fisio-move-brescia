@@ -1,0 +1,82 @@
+[
+  {
+    "slot": "hero",
+    "id": 27730431,
+    "author": "Jonathan Borba",
+    "source": "https://www.pexels.com/photo/a-woman-is-doing-a-workout-with-a-man-27730431/",
+    "download": "https://images.pexels.com/photos/27730431/pexels-photo-27730431.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "license": "https://www.pexels.com/license/",
+    "file": "media/hero.webp",
+    "dimensions": [
+      1200,
+      1800
+    ],
+    "sha256": "986f3de5d227669f06a214684d0a21008e5ee9d327fc2ab217fff24fdd60f4da",
+    "publication": "Licensed illustrative stock, not business premises/team/client work",
+    "reference_media": false
+  },
+  {
+    "slot": "sport",
+    "id": 20860583,
+    "author": "Funkcin\u0117s Terapijos Centras",
+    "source": "https://www.pexels.com/photo/man-exercising-with-physiotherapist-20860583/",
+    "download": "https://images.pexels.com/photos/20860583/pexels-photo-20860583.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "license": "https://www.pexels.com/license/",
+    "file": "media/sport.webp",
+    "dimensions": [
+      1200,
+      1800
+    ],
+    "sha256": "7aa032dbf5d6e084b130d1aabe58faa93c7234930ddde451fdfc192da7b21a3e",
+    "publication": "Licensed illustrative stock, not business premises/team/client work",
+    "reference_media": false
+  },
+  {
+    "slot": "care",
+    "id": 14797757,
+    "author": "World Sikh Organization of Canada",
+    "source": "https://www.pexels.com/photo/physiotherapist-working-with-patient-leg-14797757/",
+    "download": "https://images.pexels.com/photos/14797757/pexels-photo-14797757.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "license": "https://www.pexels.com/license/",
+    "file": "media/care.webp",
+    "dimensions": [
+      1200,
+      1800
+    ],
+    "sha256": "7278e19ad718144a7d28bf66ae75c4f102613020f86b72b770c0f711d2cfa5f8",
+    "publication": "Licensed illustrative stock, not business premises/team/client work",
+    "reference_media": false
+  },
+  {
+    "slot": "movement",
+    "id": 20860621,
+    "author": "Funkcin\u0117s Terapijos Centras",
+    "source": "https://www.pexels.com/photo/woman-helping-patient-exercising-20860621/",
+    "download": "https://images.pexels.com/photos/20860621/pexels-photo-20860621.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "license": "https://www.pexels.com/license/",
+    "file": "media/movement.webp",
+    "dimensions": [
+      1800,
+      1200
+    ],
+    "sha256": "bc2c493b927e08e47e49a6fbd660780adbd60a6b54709c169d26b61203607d70",
+    "publication": "Licensed illustrative stock, not business premises/team/client work",
+    "reference_media": false
+  },
+  {
+    "slot": "studio",
+    "id": 20860617,
+    "author": "Funkcin\u0117s Terapijos Centras",
+    "source": "https://www.pexels.com/photo/physiotherapist-exercising-with-a-patient-20860617/",
+    "download": "https://images.pexels.com/photos/20860617/pexels-photo-20860617.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "license": "https://www.pexels.com/license/",
+    "file": "media/studio.webp",
+    "dimensions": [
+      1800,
+      1200
+    ],
+    "sha256": "d6e2b6f6aa57b85c048639be75c7c881b7781e2b21b545afd187a7d8192f597a",
+    "publication": "Licensed illustrative stock, not business premises/team/client work",
+    "reference_media": false
+  }
+]

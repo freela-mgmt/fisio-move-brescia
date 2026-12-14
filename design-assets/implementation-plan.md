@@ -1,0 +1,3 @@
+# Implementation scope
+
+T0 static monorepo with web/docs. Independent measured Marple layout, not a prior business template. Four overlapping photo/narrative panels,6factual topic anchors, lowercontact/nativevideo columns instead bookingform, manual factual information cards instead unverifiedtestimonials, maplinkpanel andcontactfooter insteadtrackingmap/newsletter/hours. Source private evidence remains ignored. Mandatory palette/type and exact source structural parameters consumed. All media illustrative or officialnativeembed. Build/export and direct browser fidelity/motion/media review; published Lighthouse; user-only review dispatch once after publishedverification/referencecount.

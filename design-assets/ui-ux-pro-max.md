@@ -1,0 +1,3 @@
+# Mandatory visual selection
+
+Actual query `sports rehabilitation physiotherapy appointments --design-system -f markdown`, full output retained. Adopted exact red/pink palette in tokens.json, Bebas Neue400 headings and Source Sans3body300–700 localOFL. Generic layout/motion suggestions reference_owned; Marple blueprint takes precedence. Source metrics remain60/28hero,32section,24panel,16body. Source serif italic strapline replaced by mandatory headingfamily, not another aesthetic choice. Surface token renamed to avoid font-size collision. Hero uses readable darkforeground overlay and white type; primaryonwhite/whiteonprimary from tool.

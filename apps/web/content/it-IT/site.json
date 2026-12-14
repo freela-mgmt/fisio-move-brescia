@@ -1,0 +1,204 @@
+{
+  "meta": {
+    "title": "Fisio Move Brescia — Riabilitazione sportiva",
+    "description": "Centro di riabilitazione multidisciplinare a Brescia, Via Sardegna 5. Fisioterapia, movimento e contatto diretto con Fisio Move."
+  },
+  "brand": {
+    "name": "FISIO MOVE",
+    "city": "Brescia",
+    "address": "Via Sardegna 5, Brescia",
+    "phone": "+393409716162",
+    "phoneLabel": "+39 340 971 6162",
+    "email": "fisiomovebrescia@gmail.com",
+    "whatsapp": "https://wa.me/393409716162",
+    "instagram": "https://www.instagram.com/fisiomovebrescia/",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Fisio+Move+Via+Sardegna+5+Brescia"
+  },
+  "nav": [
+    {
+      "label": "Il centro",
+      "href": "#centro"
+    },
+    {
+      "label": "Percorsi",
+      "href": "#percorsi"
+    },
+    {
+      "label": "Approccio",
+      "href": "#approccio"
+    },
+    {
+      "label": "Video",
+      "href": "#video"
+    },
+    {
+      "label": "Contatti",
+      "href": "#contatti"
+    }
+  ],
+  "hero": {
+    "eyebrow": "Riabilitazione multidisciplinare a Brescia",
+    "title": "SPORT, PERSONA\nE MOVIMENTO.",
+    "scroll": "SCOPRI IL CENTRO",
+    "photo": "movement"
+  },
+  "intro": {
+    "title": "Un centro multidisciplinare,\nun percorso di movimento.",
+    "paragraphs": [
+      "Fisio Move è un centro di riabilitazione multidisciplinare a Brescia. Nelle proprie pubblicazioni presenta un modello biopsicosociale applicato allo sport, con il supporto di fisioterapia, nutrizione e psicologia.",
+      "Uno spazio in cui riabilitazione sportiva e movimento consapevole si incontrano. Per conoscere il percorso e fissare un primo contatto, scrivi direttamente al centro."
+    ]
+  },
+  "featured": {
+    "title": "La riabilitazione incontra lo sport",
+    "text": [
+      "I contenuti ufficiali di Fisio Move raccontano percorsi di riabilitazione sportiva, forza e ritorno al movimento.",
+      "Chiedi al centro come si svolge il primo incontro e quali professionisti possono accompagnarti nel tuo percorso."
+    ],
+    "photo": "studio",
+    "action": "CONOSCI I PERCORSI",
+    "href": "#percorsi"
+  },
+  "topics": [
+    {
+      "label": "Riabilitazione sportiva",
+      "href": "#riabilitazione"
+    },
+    {
+      "label": "Fisioterapia",
+      "href": "#approccio"
+    },
+    {
+      "label": "Movimento consapevole",
+      "href": "#riabilitazione"
+    },
+    {
+      "label": "Supporto nutrizionale",
+      "href": "#approccio"
+    },
+    {
+      "label": "Supporto psicologico",
+      "href": "#approccio"
+    },
+    {
+      "label": "Primo contatto",
+      "href": "#contatti"
+    }
+  ],
+  "panels": [
+    {
+      "id": "approccio",
+      "title": "La persona al centro del percorso",
+      "paragraphs": [
+        "Nel post di presentazione del centro, Fisio Move descrive un approccio biopsicosociale applicato allo sport.",
+        "Il modello affianca alla fisioterapia il supporto di figure della nutrizione e della psicologia. Per conoscere i professionisti e le modalità del percorso, contatta direttamente il centro.",
+        "I contenuti di questa pagina presentano l’attività del centro e non sostituiscono una valutazione individuale."
+      ],
+      "photo": "care",
+      "reverse": true,
+      "action": "PARLA CON IL CENTRO",
+      "href": "https://wa.me/393409716162"
+    },
+    {
+      "id": "riabilitazione",
+      "title": "Forza, controllo, ritorno al movimento",
+      "paragraphs": [
+        "Nei video pubblicati dal centro, il movimento è parte del racconto della riabilitazione sportiva: lavoro sulla forza, controllo del gesto e progressione dei carichi.",
+        "Ogni percorso richiede una valutazione professionale. I video documentano esperienze del centro e non sono un programma di esercizi da seguire in autonomia."
+      ],
+      "photo": "sport",
+      "reverse": false,
+      "action": "GUARDA I VIDEO UFFICIALI",
+      "href": "#video"
+    },
+    {
+      "id": "brescia",
+      "title": "Il tuo punto di partenza è a Brescia",
+      "paragraphs": [
+        "Trovi Fisio Move in Via Sardegna 5, a Brescia.",
+        "Per appuntamenti, disponibilità, orari e prezzi aggiornati, usa i contatti ufficiali. Scrivi al centro prima di passare."
+      ],
+      "photo": "hero",
+      "reverse": true,
+      "action": "APRI LA MAPPA",
+      "href": "https://www.google.com/maps/search/?api=1&query=Fisio+Move+Via+Sardegna+5+Brescia"
+    }
+  ],
+  "note": "Il primo passo è un contatto diretto. Scrivi al centro per descrivere la tua richiesta e conoscere le modalità del primo incontro.",
+  "video": {
+    "title": "Dal centro,\nal movimento.",
+    "paragraphs": [
+      "Una selezione dal profilo Instagram ufficiale: il centro racconta il lavoro nella riabilitazione sportiva.",
+      "I video restano sulla piattaforma originale. Scegli di caricare il lettore per guardarli con i suoi controlli."
+    ],
+    "sourceAction": "APRI IL PROFILO UFFICIALE",
+    "load": "CARICA IL VIDEO INSTAGRAM",
+    "close": "CHIUDI IL LETTORE",
+    "frameTitle": "Fisio Move Brescia — video ufficiale di riabilitazione sportiva",
+    "notice": "Video originale Instagram. Si chiude quando esci dalla sezione o nascondi la pagina. Le esperienze mostrate non garantiscono risultati individuali.",
+    "posts": [
+      {
+        "id": "DcyCGnxtaKj",
+        "label": "Movimento e progressione",
+        "url": "https://www.instagram.com/fisiomovebrescia/reel/DcyCGnxtaKj/"
+      },
+      {
+        "id": "DNVUBB3sIfq",
+        "label": "Riabilitazione sportiva",
+        "url": "https://www.instagram.com/fisiomovebrescia/reel/DNVUBB3sIfq/"
+      }
+    ]
+  },
+  "info": {
+    "title": "Prima di\nincontrarci.",
+    "text": "Indirizzo e contatti ufficiali, in un solo posto. Per informazioni sul percorso, parla direttamente con Fisio Move.",
+    "action": "SCRIVICI SU WHATSAPP",
+    "cards": [
+      {
+        "title": "Dove siamo",
+        "text": "Via Sardegna 5, Brescia. Apri la mappa per preparare il tuo percorso.",
+        "href": "https://www.google.com/maps/search/?api=1&query=Fisio+Move+Via+Sardegna+5+Brescia",
+        "action": "APRI LA MAPPA"
+      },
+      {
+        "title": "Come contattarci",
+        "text": "+39 340 971 6162 · fisiomovebrescia@gmail.com",
+        "href": "https://wa.me/393409716162",
+        "action": "APRI WHATSAPP"
+      },
+      {
+        "title": "Conosci il centro",
+        "text": "Sul profilo Instagram ufficiale trovi contenuti e video pubblicati da Fisio Move.",
+        "href": "https://www.instagram.com/fisiomovebrescia/",
+        "action": "VAI SU INSTAGRAM"
+      }
+    ]
+  },
+  "contact": {
+    "title": "Ci trovi\na Brescia.",
+    "text": "Via Sardegna 5, Brescia",
+    "action": "INDICAZIONI STRADALI"
+  },
+  "footer": {
+    "about": "Centro di riabilitazione multidisciplinare a Brescia. Riabilitazione sportiva e movimento consapevole.",
+    "contactsTitle": "Rimaniamo in contatto",
+    "directionsTitle": "Vieni a conoscerci",
+    "copy": "Le fotografie sono illustrative e con licenza Pexels: non ritraggono il centro, il suo staff o i suoi pazienti. I video sono pubblicazioni ufficiali nel player Instagram.",
+    "preview": "Anteprima indipendente proposta a Fisio Move Brescia, da approvare. Recapiti e informazioni provengono da fonti pubbliche; nessuna prenotazione viene registrata da questa pagina."
+  },
+  "ui": {
+    "menu": "Apri il menu",
+    "close": "Chiudi il menu",
+    "contact": "CONTATTI",
+    "book": "SCRIVI AL CENTRO",
+    "email": "E-MAIL",
+    "whatsapp": "WHATSAPP",
+    "instagram": "INSTAGRAM UFFICIALE",
+    "skip": "Vai al contenuto",
+    "illustrative": "Foto illustrativa",
+    "previous": "Informazione precedente",
+    "next": "Informazione successiva",
+    "top": "Torna in alto",
+    "videoSource": "Apri il video originale"
+  }
+}
